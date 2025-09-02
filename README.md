@@ -1,6 +1,3 @@
-Got it 👍 Here’s the **README.md** in proper Markdown format:
-
-````markdown
 # 🌐 Faizan Akram – Portfolio Website  
 
 This is my personal portfolio website built with **React**, **Tailwind CSS**, and **Framer Motion**.  
